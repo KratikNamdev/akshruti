@@ -148,6 +148,22 @@
         "relation": "MAMA MAMIJI"
       },
       {
+        "name": "DAXESH KUMAR & ALKA SHAH",
+        "relation": "MOSAJI MOSIJI"
+      },
+      {
+        "name": "PREKSHA SHAH",
+        "relation": "BEHEN"
+      },
+      {
+        "name": "JAGRAT SHAH",
+        "relation": "BHAI"
+      },
+      {
+        "name": "JAYU & VISHAL KUMAR SHAH",
+        "relation": "DIDI JIJAJI"
+      },
+      {
         "name": "PAL SHAH",
         "relation": "BEHEN"
       },
@@ -708,7 +724,6 @@
           "/assets/dress/pitthi-4.webp",
           "/assets/dress/pitthi-5.webp"
         ]
-
       },
       {
         "id": "sangeet",
