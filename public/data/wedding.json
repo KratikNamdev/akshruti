@@ -1,0 +1,1212 @@
+{
+  "meta": {
+    "title": {
+      "en": "Akshat & Shruti | 21-22 January",
+      "hi": "अक्षत & श्रुति | 21-22 जनवरी"
+    },
+    "description": {
+      "en": "Akshat and Shruti's Wedding Site | Events, themes, schedules, and all wedding updates in one place.",
+      "hi": "अक्षत और श्रुति की शादी की वेबसाइट | कार्यक्रम, ड्रेस कोड, यात्रा और शादी से जुड़ी सारी जानकारी एक ही जगह।"
+    }
+  },
+  "couple": {
+    "shortNames": {
+      "en": "Akshat & Shruti",
+      "hi": "अक्षत & श्रुति"
+    },
+    "groom": {
+      "name": {
+        "en": "Akshat",
+        "hi": "अक्षत"
+      },
+      "glowLetters": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "parentage": {
+        "en": "S/O Mr. Palkesh Shah & Mrs. Rita Shah",
+        "hi": "सुपुत्र श्री पलकेश शाह एवं श्रीमती रीता शाह"
+      }
+    },
+    "bride": {
+      "name": {
+        "en": "Shruti",
+        "hi": "श्रुति"
+      },
+      "glowLetters": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "parentage": {
+        "en": "D/O Mr. Sanjay Kumar Ji Jain & Mrs. Ratna Jain",
+        "hi": "सुपुत्री श्री संजय कुमार जी जैन एवं श्रीमती रत्ना जैन"
+      }
+    },
+    "monogram": [
+      "अ",
+      "श्रु"
+    ],
+    "instagram": {
+      "handle": "@itsakshatandshruti",
+      "url": "https://www.instagram.com/itsakshatandshruti"
+    }
+  },
+  "blessings": [
+    "श्री महावीराय नमः"
+  ],
+  "wedding": {
+    "start": "2027-01-21T00:00:00+05:30",
+    "dateRange": {
+      "en": "January 21 – 22, 2027",
+      "hi": "21 – 22 जनवरी 2027"
+    },
+    "city": {
+      "en": "Indore",
+      "hi": "इंदौर"
+    },
+    "nowHappening": {
+      "en": "Celebrating in",
+      "hi": "उत्सव स्थल"
+    },
+    "weddingOf": {
+      "en": "Together forever",
+      "hi": "सदा साथ"
+    },
+    "banner": {
+      "video": "/assets/videos/banner-engagement.mp4",
+      "image": "/assets/videos/banner-engagement.jpg"
+    },
+    "balloonPhotos": []
+  },
+  "welcome": {
+    "headline": {
+      "en": "Two families. One celebration.",
+      "hi": "दो परिवार। एक उत्सव।"
+    },
+    "letter": {
+      "en": "Your presence turns this weekend into a memory. Come celebrate with us — music, colour, and love for Akshat & Shruti.",
+      "hi": "आपकी मौजूदगी इस वीकेंड को याद बना देगी। अक्षत और श्रुति के साथ संगीत, रंग और प्यार का उत्सव मनाएँ।"
+    },
+    "tickerWords": [
+      "AWAITING YOUR PRESENCE",
+      "स्वागताकांक्षी",
+      "WELCOMING YOU",
+      "दर्शनाभिलाषी"
+    ],
+    "familyLabel": {
+      "en": "THE|FAMILY",
+      "hi": "हमारा|परिवार"
+    },
+    "groomFamilyLabel": {
+      "en": "Groom's family",
+      "hi": "वर पक्ष"
+    },
+    "brideFamilyLabel": {
+      "en": "Bride's family",
+      "hi": "वधू पक्ष"
+    },
+    "swipeHint": {
+      "en": "SWIPE TO VIEW FAMILY",
+      "hi": "परिवार देखने के लिए स्वाइप करें"
+    },
+    "familyBackground": "/assets/venue/waterlily-facade.webp",
+    "familyGroom": [
+      {
+        "name": "AMRUTLAL CHANDULAL SHAH & INDUBEN SHAH",
+        "relation": "DADAJI DADIJI"
+      },
+      {
+        "name": "PALKESH SHAH JI & RITA SHAH",
+        "relation": "PAPA MUMMY"
+      },
+      {
+        "name": "CHETAN SHAH JI & TEJAL SHAH",
+        "relation": "CHACHA CHACHI"
+      },
+      {
+        "name": "PARAG SHAH",
+        "relation": "CHACHAJI"
+      },
+      {
+        "name": "VISHAL KUMAR JI & PINKY SHAH",
+        "relation": "FUFAJI BHUAJI"
+      },
+      {
+        "name": "BHARAT KUMAR SHAH JI & JAYA BEN SHAH",
+        "relation": "NANAJI NANIJI"
+      },
+      {
+        "name": "JIGNESH SHAH JI & TEJAL SHAH",
+        "relation": "MAMA MAMIJI"
+      },
+      {
+        "name": "JIGAR SHAH JI & VANITA SHAH",
+        "relation": "MAMA MAMIJI"
+      },
+      {
+        "name": "PAL SHAH",
+        "relation": "BEHEN"
+      },
+      {
+        "name": "DEV SHAH",
+        "relation": "BHAI"
+      },
+      {
+        "name": "JEEL SHAH",
+        "relation": "BHAI"
+      },
+      {
+        "name": "HENIL SHAH",
+        "relation": "BHAI"
+      },
+      {
+        "name": "SMITH SHAH",
+        "relation": "BHAI"
+      },
+      {
+        "name": "DHRUVI SHAH",
+        "relation": "BEHEN"
+      }
+    ],
+    "familyBride": [
+      {
+        "name": "VIMAL KUMAR JI JAIN & RAJMATI JI JAIN",
+        "relation": "DADAJI DADIJI"
+      },
+      {
+        "name": "SALIL KUMAR JI JAIN (ADVOCATE) & SUNITA JAIN",
+        "relation": "BADE PAPA, BADI MAA"
+      },
+      {
+        "name": "SANJAY KUMAR JI JAIN & RATNA JAIN",
+        "relation": "PAPA MUMMY"
+      },
+      {
+        "name": "SHIKHA & RUCHIR KOTHARI",
+        "relation": "DIDI JIJAJI"
+      },
+      {
+        "name": "SAKET KUMAR JI JAIN & PRIYA JAIN",
+        "relation": "BHAIYA BHABHI"
+      },
+      {
+        "name": "RONAK JAIN",
+        "relation": "BHAI"
+      },
+      {
+        "name": "JAINISHA JAIN",
+        "relation": "BEHEN"
+      },
+      {
+        "name": "DHANVI AND RAJVEER",
+        "relation": "NIECE AND NEPHEW"
+      }
+    ],
+    "family": [],
+    "links": {
+      "events": {
+        "en": "The programme",
+        "hi": "कार्यक्रम"
+      },
+      "dress-code": {
+        "en": "What to wear",
+        "hi": "ड्रेस कोड"
+      },
+      "venue": {
+        "en": "The destination",
+        "hi": "वेन्यू"
+      },
+      "updates": {
+        "en": "Latest update",
+        "hi": "नया अपडेट"
+      }
+    },
+    "instagramLabel": {
+      "en": "Follow on Instagram",
+      "hi": "इंस्टाग्राम पर फ़ॉलो करें"
+    }
+  },
+  "bulletin": {
+    "eyebrow": {
+      "en": "The wedding bulletin",
+      "hi": "नवीनतम सूचना"
+    },
+    "title": {
+      "en": "Latest update",
+      "hi": "ज़रूरी अपडेट"
+    },
+    "badge": {
+      "en": "New",
+      "hi": "नया"
+    }
+  },
+  "moments": {
+    "eyebrow": {
+      "en": "On film",
+      "hi": "फ़िल्म पर"
+    },
+    "title": {
+      "en": "Watch our story",
+      "hi": "हमारी कहानी देखें"
+    },
+    "subtitle": {
+      "en": "Rings, cake, entrance, and family joy — a few favourite frames from our engagement.",
+      "hi": "अंगूठियाँ, केक, एंट्री और परिवार की खुशी — हमारे एंगेजमेंट के प्यारे पल।"
+    },
+    "comingSoon": {
+      "en": "Film arriving soon",
+      "hi": "फ़िल्म जल्द आएगी"
+    },
+    "videos": [
+      {
+        "id": "engagement",
+        "title": {
+          "en": "The ring",
+          "hi": "अंगूठी"
+        },
+        "caption": {
+          "en": "The quiet second when forever found a finger.",
+          "hi": "वह खामोश पल जब हमेशा के लिए अंगूठी पहनाई गई।"
+        },
+        "src": "/assets/videos/moment-ring.mp4",
+        "poster": "/assets/videos/moment-ring.jpg"
+      },
+      {
+        "id": "vows",
+        "title": {
+          "en": "Promise exchanged",
+          "hi": "वचन का आदान-प्रदान"
+        },
+        "caption": {
+          "en": "Henna-lined hands, a gold band, and a shared smile.",
+          "hi": "मेहंदी भरे हाथ, सोने की अंगूठी, और साझा मुस्कान।"
+        },
+        "src": "/assets/videos/moment-vows.mp4",
+        "poster": "/assets/videos/moment-vows.jpg"
+      },
+      {
+        "id": "cake",
+        "title": {
+          "en": "Cake cut",
+          "hi": "केक कटिंग"
+        },
+        "caption": {
+          "en": "Sweet beginning under our names and florals.",
+          "hi": "हमारे नाम और फूलों के नीचे मिठास भरी शुरुआत।"
+        },
+        "src": "/assets/videos/moment-cake.mp4",
+        "poster": "/assets/videos/moment-cake.jpg"
+      },
+      {
+        "id": "entrance",
+        "title": {
+          "en": "Grand entrance",
+          "hi": "ग्रैंड एंट्री"
+        },
+        "caption": {
+          "en": "Fog, bubbles, dhol — and the two of us walking in.",
+          "hi": "धुआँ, बुलबुले, ढोल — और हम दोनों की धमाकेदार एंट्री।"
+        },
+        "src": "/assets/videos/moment-entrance.mp4",
+        "poster": "/assets/videos/moment-entrance.jpg"
+      },
+      {
+        "id": "celebration",
+        "title": {
+          "en": "Celebration",
+          "hi": "जश्न"
+        },
+        "caption": {
+          "en": "Laughter around us while the party finds its rhythm.",
+          "hi": "चारों ओर हँसी-खुशी, और जश्न अपना रंग दिखाता है।"
+        },
+        "src": "/assets/videos/moment-celebration.mp4",
+        "poster": "/assets/videos/moment-celebration.jpg"
+      },
+      {
+        "id": "family-dance",
+        "title": {
+          "en": "With family",
+          "hi": "परिवार के साथ"
+        },
+        "caption": {
+          "en": "The hallway that turned into a procession of love.",
+          "hi": "गलियारा भी प्रेम की बारात बन गया।"
+        },
+        "src": "/assets/videos/moment-family.mp4",
+        "poster": "/assets/videos/moment-family.jpg"
+      },
+      {
+        "id": "gift",
+        "title": {
+          "en": "Surprise & smiles",
+          "hi": "सरप्राइज़ और मुस्कान"
+        },
+        "caption": {
+          "en": "Petal balloons, gifts, and a bride’s brightest laugh.",
+          "hi": "फूलों वाले गुब्बारे, तोहफे, और दुल्हन की सबसे प्यारी हँसी।"
+        },
+        "src": "/assets/videos/moment-gift.mp4",
+        "poster": "/assets/videos/moment-gift.jpg"
+      }
+    ]
+  },
+  "programme": {
+    "eyebrow": {
+      "en": "The weekend plan",
+      "hi": "वीकेंड प्लान"
+    },
+    "title": {
+      "en": "Schedule",
+      "hi": "समय सारिणी"
+    },
+    "backdrop": {
+      "en": "Schedule",
+      "hi": "समय सारिणी"
+    },
+    "days": [
+      {
+        "date": "2027-01-21",
+        "headline": {
+          "en": "Shubh aarambh, blessings, colour, and music.",
+          "hi": "शुभ आरंभ, आशीर्वाद, रंग और संगीत।"
+        },
+        "events": [
+          {
+            "id": "shubh-aarambh",
+            "name": {
+              "en": "Mangal Kalash Sthapana",
+              "hi": "मंगल कलश स्थापना"
+            },
+            "time": "7:00",
+            "period": {
+              "en": "AM",
+              "hi": "AM"
+            },
+            "note": {
+              "en": "Shubh Aarambh",
+              "hi": "शुभ आरंभ"
+            },
+            "theme": "haldi"
+          },
+          {
+            "id": "mayra",
+            "name": {
+              "en": "Mayra",
+              "hi": "मायरा"
+            },
+            "time": "10:30",
+            "period": {
+              "en": "AM",
+              "hi": "AM"
+            },
+            "note": {
+              "en": "A Heirloom of Blessings",
+              "hi": "आशीर्वाद की परंपरा"
+            },
+            "theme": "mayra"
+          },
+          {
+            "id": "haldi",
+            "name": {
+              "en": "Pitthi Parampara",
+              "hi": "पित्थी परंपरा"
+            },
+            "time": "1:30",
+            "period": {
+              "en": "PM",
+              "hi": "PM"
+            },
+            "note": {
+              "en": "The Haldi carnival",
+              "hi": "हल्दी का उत्सव"
+            },
+            "theme": "haldi"
+          },
+          {
+            "id": "sangeet",
+            "name": {
+              "en": "Starlight Groove",
+              "hi": "स्टारलाइट ग्रूव"
+            },
+            "time": "7:00",
+            "period": {
+              "en": "PM",
+              "hi": "PM"
+            },
+            "note": {
+              "en": "Sangeet and Satkar",
+              "hi": "संगीत और सत्कार"
+            },
+            "theme": "sangeet"
+          }
+        ]
+      },
+      {
+        "date": "2027-01-22",
+        "headline": {
+          "en": "Band baja, swagat, and saptapadi.",
+          "hi": "बैंड बाजा, स्वागत और सप्तपदी।"
+        },
+        "events": [
+          {
+            "id": "baaraat",
+            "name": {
+              "en": "Band Baja and Barat",
+              "hi": "बैंड बाजा और बारात"
+            },
+            "time": "10:30",
+            "period": {
+              "en": "AM",
+              "hi": "AM"
+            },
+            "note": {
+              "en": "The procession that sets the day in motion.",
+              "hi": "ढोल-बाजे के साथ दिन की शानदार शुरुआत।"
+            },
+            "theme": "baaraat"
+          },
+          {
+            "id": "swagat",
+            "name": {
+              "en": "Swagat Samagam",
+              "hi": "स्वागत समागम"
+            },
+            "time": "12:30",
+            "period": {
+              "en": "PM",
+              "hi": "PM"
+            },
+            "note": {
+              "en": "Atithi Abhinandan",
+              "hi": "अतिथि अभिनंदन"
+            },
+            "theme": "reception"
+          },
+          {
+            "id": "saptapadi",
+            "name": {
+              "en": "Saptapadi",
+              "hi": "सप्तपदी"
+            },
+            "time": "12:39",
+            "period": {
+              "en": "PM",
+              "hi": "PM"
+            },
+            "note": {
+              "en": "Parinayan Sanskar",
+              "hi": "परिणयन संस्कार"
+            },
+            "theme": "phere"
+          }
+        ]
+      }
+    ]
+  },
+  "dressCode": {
+    "eyebrow": {
+      "en": "Guest styling",
+      "hi": "मेहमान स्टाइल"
+    },
+    "title": {
+      "en": "Lookbook",
+      "hi": "लुकबुक"
+    },
+    "themes": [
+      {
+        "id": "mayra",
+        "texture": "mayra",
+        "event": {
+          "en": "Mayra",
+          "hi": "मायरा"
+        },
+        "eyebrow": {
+          "en": "Day 1 / A Heirloom of Blessings",
+          "hi": "दिन 1 / आशीर्वाद की परंपरा"
+        },
+        "guidance": {
+          "en": [
+            "Soft heirloom pastels for the Mayra blessings",
+            "Choose from the 5 approved guest shades only"
+          ],
+          "hi": [
+            "मायरा के आशीर्वाद के लिए नरम पेस्टल शेड्स",
+            "केवल ये 5 अप्रूव्ड गेस्ट शेड्स चुनें"
+          ]
+        },
+        "pills": {
+          "en": [
+            "Indo-western sets",
+            "Lehengas",
+            "Shararas",
+            "Kurtas",
+            "Open Sherwani",
+            "Nehru Jackets"
+          ],
+          "hi": [
+            "इंडो-वेस्टर्न सेट",
+            "लहंगे",
+            "शरारे",
+            "कुर्ते",
+            "ओपन शेरवानी",
+            "नेहरू जैकेट"
+          ]
+        },
+        "menPills": [
+          3,
+          4,
+          5
+        ],
+        "colors": [
+          {
+            "name": {
+              "en": "Dusty Lavender",
+              "hi": "डस्टी लैवेंडर"
+            },
+            "value": "#A99ABF"
+          },
+          {
+            "name": {
+              "en": "Powder Blue",
+              "hi": "पाउडर ब्लू"
+            },
+            "value": "#AFC7D8"
+          },
+          {
+            "name": {
+              "en": "Soft Taupe",
+              "hi": "सॉफ्ट टोप"
+            },
+            "value": "#A99A8A"
+          },
+          {
+            "name": {
+              "en": "Sage Green",
+              "hi": "सेज ग्रीन"
+            },
+            "value": "#8CA396"
+          },
+          {
+            "name": {
+              "en": "Muted Terracotta",
+              "hi": "म्यूटेड टेराकोटा"
+            },
+            "value": "#B87962"
+          }
+        ],
+        "cardBg": "#faf8f4",
+        "cardText": "#2f2a26",
+        "cardMuted": "#5c554c",
+        "cardAccent": "#A99ABF",
+        "stageBg": "#ebe5dc",
+        "stageAccent": "#B87962",
+        "examples": [
+          "/assets/dress/mayra-look-1.webp",
+          "/assets/dress/mayra-look-2.webp",
+          "/assets/dress/mayra-look-3.webp",
+          "/assets/dress/mayra-look-4.webp",
+          "/assets/dress/mayra-look-5.webp",
+          "/assets/dress/mayra-look-6.webp"
+        ]
+      },
+      {
+        "id": "haldi",
+        "texture": "haldi",
+        "event": {
+          "en": "Pitthi Parampara",
+          "hi": "पित्थी परंपरा"
+        },
+        "eyebrow": {
+          "en": "Day 1 / The Haldi Carnival",
+          "hi": "दिन 1 / हल्दी कार्निवल"
+        },
+        "guidance": {
+          "en": [
+            "Fresh carnival pastels for Pitthi Parampara",
+            "Choose from the 5 approved guest shades only"
+          ],
+          "hi": [
+            "पित्थी परंपरा के लिए फ्रेश कार्निवल पेस्टल्स",
+            "केवल ये 5 अप्रूव्ड गेस्ट शेड्स चुनें"
+          ]
+        },
+        "pills": {
+          "en": [
+            "Indo-western sets",
+            "Lehengas",
+            "Shararas",
+            "Kurtas",
+            "Open Sherwani",
+            "Nehru Jackets"
+          ],
+          "hi": [
+            "इंडो-वेस्टर्न सेट",
+            "लहंगे",
+            "शरारे",
+            "कुर्ते",
+            "ओपन शेरवानी",
+            "नेहरू जैकेट"
+          ]
+        },
+        "menPills": [
+          3,
+          4,
+          5
+        ],
+        "colors": [
+          {
+            "name": {
+              "en": "Pastel Lilac",
+              "hi": "पेस्टल लिलाक"
+            },
+            "value": "#B7A4D0"
+          },
+          {
+            "name": {
+              "en": "Soft Peach",
+              "hi": "सॉफ्ट पीच"
+            },
+            "value": "#E9B6A5"
+          },
+          {
+            "name": {
+              "en": "Pistachio Green",
+              "hi": "पिस्ता ग्रीन"
+            },
+            "value": "#B8C99A"
+          },
+          {
+            "name": {
+              "en": "Light Coral / Blush",
+              "hi": "लाइट कोरल / ब्लश"
+            },
+            "value": "#EC9F96"
+          },
+          {
+            "name": {
+              "en": "Mint Green",
+              "hi": "मिंट ग्रीन"
+            },
+            "value": "#9ED2C6"
+          }
+        ],
+        "cardBg": "#faf8f4",
+        "cardText": "#2f2a26",
+        "cardMuted": "#5c554c",
+        "cardAccent": "#EC9F96",
+        "stageBg": "#ebe5dc",
+        "stageAccent": "#B8C99A",
+        "examples": [
+          "/assets/dress/pitthi-1.webp",
+          "/assets/dress/pitthi-2.webp",
+          "/assets/dress/pitthi-3.webp",
+          "/assets/dress/pitthi-4.webp",
+          "/assets/dress/pitthi-5.webp"
+        ]
+
+      },
+      {
+        "id": "sangeet",
+        "texture": "sangeet",
+        "event": {
+          "en": "Starlight Groove",
+          "hi": "स्टारलाइट ग्रूव"
+        },
+        "eyebrow": {
+          "en": "Day 1 / Sangeet and Satkar",
+          "hi": "दिन 1 / संगीत और सत्कार"
+        },
+        "guidance": {
+          "en": [
+            "Deep evening shades for Sangeet and Satkar",
+            "Choose from the 5 approved guest shades only"
+          ],
+          "hi": [
+            "संगीत और सत्कार के लिए गहरे शाम के शेड्स",
+            "केवल ये 5 अप्रूव्ड गेस्ट शेड्स चुनें"
+          ]
+        },
+        "pills": {
+          "en": [
+            "Anarkalis",
+            "Shararas",
+            "Lehengas",
+            "Drape Sarees",
+            "Black Sherwani",
+            "Achkan",
+            "Tuxedo",
+            "Suits"
+          ],
+          "hi": [
+            "अनारकली",
+            "शरारे",
+            "लहंगे",
+            "ड्रेप साड़ियाँ",
+            "ब्लैक शेरवानी",
+            "अचकन",
+            "टक्सीडो",
+            "सूट"
+          ]
+        },
+        "menPills": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "colors": [
+          {
+            "name": {
+              "en": "Classic Black",
+              "hi": "क्लासिक ब्लैक"
+            },
+            "value": "#17191F"
+          },
+          {
+            "name": {
+              "en": "Emerald Green",
+              "hi": "एमरल्ड ग्रीन"
+            },
+            "value": "#176B52"
+          },
+          {
+            "name": {
+              "en": "Steel Blue",
+              "hi": "स्टील ब्लू"
+            },
+            "value": "#58758D"
+          },
+          {
+            "name": {
+              "en": "Deep Plum / Violet",
+              "hi": "डीप प्लम / वायलेट"
+            },
+            "value": "#63365F"
+          },
+          {
+            "name": {
+              "en": "Smoky Mauve",
+              "hi": "स्मोकी मॉव"
+            },
+            "value": "#96718E"
+          }
+        ],
+        "cardBg": "#faf8f4",
+        "cardText": "#2f2a26",
+        "cardMuted": "#5c554c",
+        "cardAccent": "#63365F",
+        "stageBg": "#ebe5dc",
+        "stageAccent": "#176B52",
+        "examples": [
+          "/assets/dress/sangeet-look-1.webp",
+          "/assets/dress/sangeet-look-2.webp",
+          "/assets/dress/sangeet-look-3.webp",
+          "/assets/dress/sangeet-look-4.webp",
+          "/assets/dress/sangeet-look-5.webp"
+        ]
+      },
+      {
+        "id": "baraat",
+        "texture": "baraat",
+        "event": {
+          "en": "Barat, Phere & Atithi Abhinandan",
+          "hi": "बारात, फेरे और अतिथि अभिनंदन"
+        },
+        "eyebrow": {
+          "en": "Day 2 / Band Baja and Barat",
+          "hi": "दिन 2 / बैंड बाजा और बारात"
+        },
+        "guidance": {
+          "en": [
+            "Warm soft tones for Barat, Phere and guest welcome",
+            "Choose from the 5 approved guest shades only"
+          ],
+          "hi": [
+            "बारात, फेरे और अतिथि अभिनंदन के लिए नरम गर्म शेड्स",
+            "केवल ये 5 अप्रूव्ड गेस्ट शेड्स चुनें"
+          ]
+        },
+        "pills": {
+          "en": [
+            "Lehengas",
+            "Sarees",
+            "Sherwani",
+            "Open Sherwani",
+            "Achkan",
+            "Blazers",
+            "Suits"
+          ],
+          "hi": [
+            "लहंगे",
+            "साड़ियाँ",
+            "शेरवानी",
+            "ओपन शेरवानी",
+            "अचकन",
+            "ब्लेज़र",
+            "सूट"
+          ]
+        },
+        "menPills": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "colors": [
+          {
+            "name": {
+              "en": "Pastel Pink / Rose",
+              "hi": "पेस्टल पिंक / रोज़"
+            },
+            "value": "#C28D98"
+          },
+          {
+            "name": {
+              "en": "Olive Green",
+              "hi": "ऑलिव ग्रीन"
+            },
+            "value": "#9A9A70"
+          },
+          {
+            "name": {
+              "en": "Slate Blue",
+              "hi": "स्लेट ब्लू"
+            },
+            "value": "#75899C"
+          },
+          {
+            "name": {
+              "en": "Warm Beige / Fawn",
+              "hi": "वार्म बेज / फॉन"
+            },
+            "value": "#D8B9AD"
+          },
+          {
+            "name": {
+              "en": "Mauve Taupe",
+              "hi": "मॉव टोप"
+            },
+            "value": "#A58D91"
+          }
+        ],
+        "cardBg": "#faf8f4",
+        "cardText": "#2f2a26",
+        "cardMuted": "#5c554c",
+        "cardAccent": "#C28D98",
+        "stageBg": "#ebe5dc",
+        "stageAccent": "#75899C",
+        "examples": [
+          "/assets/dress/baraat-look-1.webp",
+          "/assets/dress/baraat-look-2.webp",
+          "/assets/dress/baraat-look-3.webp",
+          "/assets/dress/baraat-look-4.webp",
+          "/assets/dress/baraat-look-5.webp",
+          "/assets/dress/baraat-look-6.webp"
+        ]
+      }
+    ]
+  },
+  "destination": {
+    "eyebrow": {
+      "en": "The wedding destination",
+      "hi": "विवाह स्थल"
+    },
+    "titleLead": {
+      "en": "Meet us in",
+      "hi": "मिलते हैं"
+    },
+    "titleEm": {
+      "en": "Indore",
+      "hi": "इंदौर"
+    },
+    "subtitle": {
+      "en": "Waterlily opens its doors for two days of vows, music, and family.",
+      "hi": "वाटरलिली में दो दिन — वचन, संगीत और परिवार के साथ।"
+    },
+    "venue": {
+      "eyebrow": {
+        "en": "The setting for our celebration",
+        "hi": "हमारे उत्सव का ठिकाना"
+      },
+      "name": {
+        "en": "Waterlily",
+        "hi": "वाटरलिली"
+      },
+      "nameEm": {
+        "en": "Indore",
+        "hi": "इंदौर"
+      },
+      "address": {
+        "en": "Waterlily",
+        "hi": "वाटरलिली"
+      },
+      "region": {
+        "en": "Indore, Madhya Pradesh",
+        "hi": "इंदौर, मध्य प्रदेश"
+      },
+      "gallery": [
+        {
+          "src": "/assets/venue/waterlily-night.webp",
+          "caption": {
+            "en": "Waterlily by evening",
+            "hi": "शाम को वाटरलिली"
+          }
+        },
+        {
+          "src": "/assets/venue/waterlily-facade.webp",
+          "caption": {
+            "en": "The grand arches",
+            "hi": "भव्य मेहराबें"
+          }
+        },
+        {
+          "src": "/assets/venue/waterlily-lounge.webp",
+          "caption": {
+            "en": "Lounge & courtyard",
+            "hi": "लाउंज और आँगन"
+          }
+        },
+        {
+          "src": "/assets/venue/waterlily-banquet.webp",
+          "caption": {
+            "en": "Celebration hall",
+            "hi": "उत्सव हॉल"
+          }
+        },
+        {
+          "src": "/assets/venue/waterlily-stage.webp",
+          "caption": {
+            "en": "Stage & seating",
+            "hi": "मंच और बैठक"
+          }
+        }
+      ],
+      "storyLead": {
+        "en": "Elegant halls & warm hospitality.",
+        "hi": "शानदार हॉल और आत्मीय मेहमाननवाज़ी।"
+      },
+      "descriptionLead": {
+        "en": "Two days of celebration at ",
+        "hi": ""
+      },
+      "descriptionStrong": {
+        "en": "Waterlily, Indore.",
+        "hi": "वाटरलिली, इंदौर में दो दिनों का उत्सव।"
+      },
+      "mapsUrl": "https://maps.google.com/?q=Waterlily+Indore",
+      "mapsLabel": {
+        "en": "Find us on Google Maps",
+        "hi": "गूगल मैप्स पर देखें"
+      }
+    }
+  },
+  "timeline": {
+    "eyebrow": {
+      "en": "Milestones",
+      "hi": "माइलस्टोन्स"
+    },
+    "title": {
+      "en": "Important Dates",
+      "hi": "महत्वपूर्ण तिथियाँ"
+    },
+    "items": [
+      {
+        "date": {
+          "en": "November 22",
+          "hi": "22 नवंबर"
+        },
+        "title": {
+          "en": "Railway Bookings Open",
+          "hi": "ट्रेन बुकिंग शुरू"
+        },
+        "text": {
+          "en": "General bookings open for travel to Indore.",
+          "hi": "इंदौर की यात्रा के लिए रेल बुकिंग्स आमतौर पर इसी समय से खुलती हैं।"
+        },
+        "icon": "train"
+      },
+      {
+        "date": {
+          "en": "November–December",
+          "hi": "नवंबर–दिसंबर"
+        },
+        "title": {
+          "en": "Start Shopping",
+          "hi": "शॉपिंग शुरू करें"
+        },
+        "text": {
+          "en": "Time to scout for the perfect outfits for all the events!",
+          "hi": "हर फ़ंक्शन के लिए अपने outfits और लुक्स सोचना शुरू कर दीजिए।"
+        },
+        "icon": "shopping"
+      },
+      {
+        "date": {
+          "en": "December",
+          "hi": "दिसंबर"
+        },
+        "title": {
+          "en": "Book Flight Tickets",
+          "hi": "फ्लाइट्स देखना शुरू करें"
+        },
+        "text": {
+          "en": "Start looking for the best fares early — peak season fills up fast.",
+          "hi": "अच्छे fares और सही timings के लिए थोड़ा पहले देखना हमेशा बेहतर रहता है।"
+        },
+        "icon": "plane"
+      },
+      {
+        "date": {
+          "en": "January 5",
+          "hi": "5 जनवरी"
+        },
+        "title": {
+          "en": "Confirm Your Details",
+          "hi": "अपनी जानकारी कन्फर्म करें"
+        },
+        "text": {
+          "en": "Please confirm attendance, mode of travel, arrival & departure date/time.",
+          "hi": "अपनी उपस्थिति, कैसे आ रहे हैं, कब पहुँचेंगे और कब लौटेंगे, यह हमें बता दें।"
+        },
+        "icon": "confirm"
+      }
+    ]
+  },
+  "notes": {
+    "eyebrow": {
+      "en": "Good to know",
+      "hi": "आने से पहले"
+    },
+    "title": {
+      "en": "Little notes",
+      "hi": "ज़रूरी बातें"
+    },
+    "faqs": [
+      {
+        "question": {
+          "en": "What about accommodation?",
+          "hi": "रहने की व्यवस्था कैसी होगी?"
+        },
+        "answer": {
+          "en": "Someone from the planning team will be reaching out to you personally to coordinate the accommodation a few weeks before the wedding.",
+          "hi": "शादी से कुछ हफ्ते पहले हमारी टीम आपसे सीधे संपर्क करके रहने की सारी details साझा करेगी।"
+        }
+      },
+      {
+        "question": {
+          "en": "What should I wear?",
+          "hi": "क्या पहनना चाहिए?"
+        },
+        "answer": {
+          "en": "Comfortable ethnic wear for the various events. We've covered specific suggestions in the Dress Code section above — do give it a look!",
+          "hi": "हर समारोह के लिए आरामदायक इंडियन वियर सबसे अच्छा रहेगा। ऊपर ड्रेस कोड सेक्शन में हर फ़ंक्शन के लिए कुछ खास सुझाव भी दिए गए हैं।"
+        }
+      },
+      {
+        "question": {
+          "en": "How will the weather be?",
+          "hi": "मौसम कैसा रहेगा?"
+        },
+        "answer": {
+          "en": "January in Indore is pleasant during the day, but evenings and nights get cold. We'd recommend carrying at least one warm layer — a shawl or a jacket.",
+          "hi": "जनवरी में इंदौर के दिन सुहावने रहते हैं, लेकिन शाम और रात में अच्छी ठंड होती है। एक शॉल या जैकेट ज़रूर साथ रखें।"
+        }
+      }
+    ]
+  },
+  "rsvp": {
+    "groom": [
+      {
+        "name": {
+          "en": "Shri Palkesh Shah",
+          "hi": "श्री पलकेश शाह"
+        },
+        "phone": "9425078017",
+        "display": "94250 78017"
+      },
+      {
+        "name": {
+          "en": "Shri Chetan Shah",
+          "hi": "श्री चेतन शाह"
+        },
+        "phone": "+919429084502",
+        "display": "+91 94290 84502"
+      }
+    ],
+    "bride": [
+      {
+        "name": {
+          "en": "Salil Kumar Ji Jain",
+          "hi": "श्री सलिल कुमार जी जैन"
+        },
+        "phone": "+919425453107",
+        "display": "+91 94254 53107"
+      },
+      {
+        "name": {
+          "en": "Sanjay Kumar Ji Jain",
+          "hi": "श्री संजय कुमार जी जैन"
+        },
+        "phone": "9340405085",
+        "display": "9340405085"
+      }
+    ]
+  },
+  "countdown": {
+    "label": {
+      "en": "days to go",
+      "hi": "दिन बाकी"
+    },
+    "date": {
+      "en": "21 January, Indore",
+      "hi": "21 जनवरी · इंदौर"
+    }
+  },
+  "instagramFeed": {
+    "title": {
+      "en": "Follow along",
+      "hi": "हमारे साथ जुड़े रहें"
+    },
+    "images": []
+  },
+  "footer": {
+    "note": {
+      "en": "",
+      "hi": ""
+    },
+    "eyebrow": {
+      "en": "Together with our families",
+      "hi": "हमारे परिवारों के साथ"
+    },
+    "invite": {
+      "en": "With the blessings of our elders and hearts full of joy, we invite you to celebrate the beginning of our new journey. Your presence will make our special day complete.",
+      "hi": "बड़ों के आशीर्वाद और खुशियों भरे दिल के साथ, हम आपको अपने नए सफर की शुरुआत मनाने के लिए आमंत्रित करते हैं। आपकी मौजूदगी से ही ये दिन पूरा होगा।"
+    },
+    "thanks": {
+      "en": "Your presence is the greatest gift.",
+      "hi": "आपकी मौजूदगी ही हमारा सबसे बड़ा तोहफा है।"
+    },
+    "rsvpTitle": {
+      "en": "RSVP",
+      "hi": "RSVP"
+    },
+    "groomRsvpLabel": {
+      "en": "Groom side",
+      "hi": "वर पक्ष"
+    },
+    "brideRsvpLabel": {
+      "en": "Bride side",
+      "hi": "वधू पक्ष"
+    },
+    "blessing": {
+      "en": "Together with our families",
+      "hi": "हमारे परिवारों के साथ"
+    }
+  }
+}

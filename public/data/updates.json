@@ -1,0 +1,26 @@
+[
+  {
+    "id": "venue-reveal",
+    "date": {
+      "en": "11 November 2026",
+      "hi": "11 नवंबर 2026"
+    },
+    "category": {
+      "en": "Venue update",
+      "hi": "वेन्यू अपडेट"
+    },
+    "title": {
+      "en": "We are celebrating at Waterlily, Indore",
+      "hi": "अब मिलेंगे वाटरलिली, इंदौर में"
+    },
+    "detail": {
+      "en": "The wedding functions will take place at Waterlily, Indore on 21–22 January 2027. Discover the venue below.",
+      "hi": "हमारे विवाह के सभी समारोह 21–22 जनवरी 2027 को वाटरलिली, इंदौर में होंगे। वेन्यू की पूरी जानकारी नीचे देखें।"
+    },
+    "actionLabel": {
+      "en": "Venue revealed",
+      "hi": "वेन्यू घोषित"
+    },
+    "target": "venue"
+  }
+]

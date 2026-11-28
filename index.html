@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Akshat & Shruti | 21-22 January</title>
+    <meta name="description" content="Akshat and Shruti's Wedding Site | Events, themes, schedules, and all wedding updates in one place." />
+    <meta name="theme-color" content="#f7f3ee" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Akshat & Shruti | 21-22 January" />
+    <meta property="og:description" content="Akshat and Shruti's Wedding Site | Events, themes, schedules, and all wedding updates in one place." />
+    <meta property="og:image" content="/assets/welcome-couple.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Great+Vibes&family=Hind:wght@300;400;500;600;700&display=swap"
+    />
+    <link rel="preload" as="image" href="/assets/welcome-couple.webp" />
+
+    <style>
+      :root { color-scheme: light; --boot-bg: #f7f3ee; }
+      body { margin: 0; background: var(--boot-bg); }
+      #boot-splash {
+        position: fixed; inset: 0; z-index: 9999; background: var(--boot-bg);
+        opacity: 0; pointer-events: none; transition: opacity 220ms ease-out;
+      }
+      #boot-splash.boot-splash--visible { opacity: 1; pointer-events: auto; }
+      #boot-splash.boot-splash--exit { opacity: 0; pointer-events: none; }
+    </style>
+  </head>
+  <body>
+    <div id="boot-splash" aria-hidden="true"></div>
+    <div id="root"></div>
+    <script>
+      (function () {
+        try {
+          var saved = window.localStorage.getItem("site-language");
+          var fromUrl = new URLSearchParams(window.location.search).get("lang");
+          var language = fromUrl === "hi" || (fromUrl !== "en" && saved === "hi") ? "hi" : "en";
+          document.documentElement.lang = language;
+          document.documentElement.dataset.uiLang = language;
+        } catch (error) {}
+        if (window.location.pathname.indexOf("/ops") === 0) {
+          var splash = document.getElementById("boot-splash");
+          if (splash) splash.remove();
+        } else {
+          window.__bootSplashRevealTimer = window.setTimeout(function () {
+            var splash = document.getElementById("boot-splash");
+            if (splash) splash.classList.add("boot-splash--visible");
+          }, 180);
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

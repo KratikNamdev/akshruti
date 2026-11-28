@@ -1,0 +1,538 @@
+.travel-timeline-paper-flow {
+  position: relative;
+  background:
+    repeating-linear-gradient(-38deg, rgba(47, 93, 80, 0.04) 0 1px, transparent 1px 10px),
+    linear-gradient(180deg, #ebe8e1, #f2efe9 50%, #e8e4dc);
+}
+
+.destination-editorial {
+  position: relative;
+  padding: 2.4rem 0 3.2rem;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(232, 214, 180, 0.35), rgba(251, 247, 239, 0) 28%);
+}
+
+.destination-editorial::before {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(40rem, 90vw);
+  height: 2px;
+  content: "";
+  background: linear-gradient(90deg, transparent, rgba(240, 196, 92, 0.85), transparent);
+  box-shadow: 0 0 14px rgba(240, 196, 92, 0.6);
+  transform: translateX(-50%);
+}
+
+.destination-editorial__pair {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: 1.4rem;
+  width: min(100% - 2rem, 72rem);
+  margin: 0 auto;
+  align-items: center;
+}
+
+.destination-editorial__intro {
+  position: relative;
+  padding: 1.2rem 0.25rem 0.4rem;
+  overflow: visible;
+  background: transparent;
+}
+
+.destination-editorial__intro-temple {
+  position: absolute;
+  top: 1.5rem;
+  left: -14%;
+  width: min(44rem, 120vw);
+  max-width: none;
+  opacity: 0.38;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+.destination-editorial__intro-botanical {
+  position: absolute;
+  top: 2rem;
+  right: -0.5rem;
+  width: clamp(6rem, 20vw, 11rem);
+  opacity: 0.85;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+.destination-editorial__intro-content {
+  position: relative;
+  z-index: 2;
+  max-width: 36rem;
+  margin: 0;
+}
+
+.destination-editorial__intro-compass {
+  display: block;
+  width: min(22rem, 82vw);
+  height: auto;
+  margin: 0 0 1.1rem;
+  color: #b8893a;
+}
+
+.destination-editorial__intro-eyebrow {
+  color: #b4863a;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.4em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+html[data-ui-lang="hi"] .destination-editorial__intro-eyebrow {
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+}
+
+.destination-editorial__intro-title {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.2rem;
+  color: #0b302c;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 9vw, 3.6rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+}
+
+.destination-editorial__intro-title em {
+  display: inline-block;
+  margin-left: 0.08em;
+  color: #b48634;
+  font-style: italic;
+  letter-spacing: -0.055em;
+}
+
+html[data-ui-lang="hi"] .destination-editorial__intro-title {
+  letter-spacing: 0;
+  line-height: 1.1;
+}
+
+html[data-ui-lang="hi"] .destination-editorial__intro-title em,
+html[data-ui-lang="hi"] .ivara-venue__heading h3 em {
+  font-style: normal;
+  letter-spacing: 0;
+}
+
+.destination-editorial__intro-divider {
+  width: 13.5rem;
+  height: auto;
+  margin-top: 1.4rem;
+  color: #c09447;
+}
+
+.destination-editorial__intro-subtitle {
+  max-width: 22rem;
+  margin-top: 0.8rem;
+  color: #52617a;
+  font-family: var(--font-body);
+  font-size: 1.04rem;
+  line-height: 1.52;
+}
+
+.destination-editorial__intro.is-reveal-ready:not(.is-visible) .destination-editorial__intro-content > * {
+  opacity: 0;
+  transform: translateY(1rem);
+}
+
+.destination-editorial__intro-content > * {
+  transition:
+    opacity 0.9s ease,
+    transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.destination-editorial__intro-content > *:nth-child(2) { transition-delay: 0.08s; }
+.destination-editorial__intro-content > *:nth-child(3) { transition-delay: 0.16s; }
+.destination-editorial__intro-content > *:nth-child(4) { transition-delay: 0.24s; }
+.destination-editorial__intro-content > *:nth-child(5) { transition-delay: 0.32s; }
+
+/* Venue card */
+.ivara-venue {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 40rem;
+  margin: 0;
+  padding: 2rem 0.55rem 0.55rem;
+  border: 1px solid rgba(188, 140, 55, 0.5);
+  border-radius: 1.45rem 1.45rem 1rem 1rem;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(218, 176, 91, 0.14), transparent 32%),
+    linear-gradient(145deg, rgba(255, 253, 247, 0.99), rgba(250, 243, 229, 0.98));
+  box-shadow:
+    inset 0 0 0 3px rgba(255, 255, 255, 0.7),
+    0 14px 32px -26px rgba(61, 43, 25, 0.55);
+  color: #b48634;
+  transition:
+    opacity 1s ease,
+    transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+  justify-self: stretch;
+}
+
+.ivara-venue.is-reveal-ready:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(2rem);
+}
+
+.ivara-venue::before,
+.ivara-venue::after {
+  position: absolute;
+  top: 1.1rem;
+  width: 5.2rem;
+  height: 1px;
+  content: "";
+  background: linear-gradient(90deg, transparent, rgba(188, 140, 55, 0.6));
+}
+
+.ivara-venue::before {
+  left: 1.1rem;
+}
+
+.ivara-venue::after {
+  right: 1.1rem;
+  transform: scaleX(-1);
+}
+
+.destination-editorial__venue-notice-seal {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: grid;
+  width: 3.8rem;
+  height: 3.8rem;
+  place-items: center;
+  border: 1px solid rgba(188, 140, 55, 0.55);
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffdf7, #fbf2df);
+  box-shadow:
+    inset 0 0 0 3px #f6f1e8,
+    0 8px 20px -12px rgba(120, 80, 20, 0.5);
+  transform: translate(-50%, -50%);
+}
+
+.destination-editorial__venue-notice-seal svg {
+  width: 2.1rem;
+  height: 2.1rem;
+  fill: none;
+  stroke: #b8893a;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+}
+
+.ivara-venue__heading {
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.destination-editorial__venue-notice-eyebrow {
+  color: #b4863a;
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.ivara-venue__heading h3 {
+  margin: 0.45rem 0 0.5rem;
+  color: #0b302c;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 7vw, 2.8rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+}
+
+.ivara-venue__heading h3 em {
+  color: #b48634;
+  font-style: italic;
+}
+
+.ivara-venue__address {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  color: #3c4656;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+.ivara-venue__address svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0.1rem;
+  color: #b8893a;
+  stroke-width: 1.6;
+}
+
+.ivara-venue__address small {
+  display: block;
+  margin-top: 0.2rem;
+  color: #7a8291;
+  font-size: 0.8rem;
+}
+
+.ivara-venue__gallery-wrap {
+  margin-top: 1.4rem;
+}
+
+.ivara-venue__gallery {
+  display: flex;
+  overflow-x: auto;
+  border-radius: 1rem;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.ivara-venue__gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.ivara-venue__photo {
+  position: relative;
+  width: 100%;
+  min-width: 100%;
+  margin: 0;
+  aspect-ratio: 1.85;
+  max-height: 14.5rem;
+  scroll-snap-align: start;
+}
+
+.ivara-venue__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ivara-venue__photo::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(
+    180deg,
+    rgba(8, 6, 5, 0.05) 0%,
+    rgba(8, 6, 5, 0.2) 40%,
+    rgba(8, 6, 5, 0.72) 78%,
+    rgba(8, 6, 5, 0.88) 100%
+  );
+  pointer-events: none;
+}
+
+.ivara-venue__photo figcaption {
+  position: absolute;
+  right: 1rem;
+  bottom: 0.85rem;
+  left: 1rem;
+  z-index: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  color: #fffaf4;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
+}
+
+.ivara-venue__photo figcaption span:first-child {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+.ivara-venue__count {
+  color: rgba(255, 238, 200, 0.85);
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.ivara-venue__thumbnails {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.45rem;
+  margin-top: 0.65rem;
+  padding: 0 0.15rem;
+}
+
+.ivara-venue__thumbnails button {
+  overflow: hidden;
+  padding: 0.12rem;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.ivara-venue__thumbnails button.is-active {
+  border-color: #c49a4c;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+}
+
+.ivara-venue__thumbnails button:hover {
+  transform: translateY(-1px);
+}
+
+.ivara-venue__thumbnails img {
+  width: 100%;
+  aspect-ratio: 1.35;
+  height: 3.4rem;
+  border-radius: 0.35rem;
+  object-fit: cover;
+}
+
+.ivara-venue__story {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.15rem 0.9rem 1.1rem;
+  text-align: center;
+}
+
+.ivara-venue__story-lead {
+  color: #8a6a3d;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 4vw, 1.45rem);
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.ivara-venue__description {
+  margin-top: 0.55rem;
+  color: #6b7280;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+}
+
+.ivara-venue__description strong {
+  color: #3a4456;
+  font-weight: 400;
+}
+
+.ivara-venue__maps {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: 1.1rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid #b49960;
+  border-radius: 0.45rem;
+  background: #193e34;
+  color: #fff8e9;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  text-decoration: none;
+  box-shadow: 0 10px 22px -14px rgba(10, 40, 30, 0.8);
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.ivara-venue__maps:hover {
+  background: #1f4a3e;
+  transform: translateY(-1px);
+}
+
+.ivara-venue__maps svg {
+  width: 1rem;
+  height: 1rem;
+  color: #e7c98a;
+  stroke-width: 1.6;
+}
+
+@media (min-width: 768px) {
+  .destination-editorial {
+    padding: 3rem 0 3.6rem;
+  }
+  .destination-editorial__pair {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: clamp(1.5rem, 3vw, 2.8rem);
+    align-items: center;
+  }
+  .destination-editorial__intro {
+    z-index: 2;
+    min-height: auto;
+    padding: 1.5rem 0.5rem 1rem;
+  }
+  .destination-editorial__intro-content {
+    max-width: 28rem;
+  }
+  .destination-editorial__intro-compass {
+    width: 16rem;
+  }
+  .destination-editorial__intro-eyebrow {
+    font-size: 0.72rem;
+  }
+  .destination-editorial__intro-title {
+    max-width: 22rem;
+    font-size: clamp(2.5rem, 4.2vw, 3.5rem);
+  }
+  .destination-editorial__intro-divider {
+    width: 11rem;
+  }
+  .destination-editorial__intro-subtitle {
+    max-width: 22rem;
+    font-size: 1.02rem;
+  }
+  .destination-editorial__intro-botanical {
+    top: 1.5rem;
+    right: 1rem;
+    width: 12rem;
+    height: auto;
+    object-fit: contain;
+    object-position: right top;
+    opacity: 0.55;
+  }
+  .destination-editorial__intro-temple {
+    top: 2rem;
+    left: -4%;
+    width: min(48rem, 70vw);
+    opacity: 0.22;
+  }
+  .ivara-venue {
+    max-width: none;
+    justify-self: stretch;
+  }
+  .ivara-venue__photo {
+    max-height: 16rem;
+  }
+  .ivara-venue__thumbnails img {
+    height: 3.8rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .destination-editorial__pair {
+    gap: 3rem;
+  }
+  .ivara-venue {
+    padding: 2.4rem 1.6rem 1.5rem;
+  }
+  .ivara-venue__heading h3 {
+    font-size: clamp(2.2rem, 3vw, 2.9rem);
+  }
+}
+
+@media (max-width: 767px) {
+  .destination-editorial__intro-content {
+    margin: 0 auto;
+    text-align: left;
+  }
+  .destination-editorial__intro-compass {
+    margin-inline: auto;
+  }
+  .ivara-venue {
+    max-width: 40rem;
+    margin-inline: auto;
+  }
+}

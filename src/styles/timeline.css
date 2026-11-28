@@ -1,0 +1,219 @@
+.dates-grid {
+  --dg-ink: #0b302c;
+  --dg-soft: #6f675e;
+  --dg-gold: #b48634;
+  --dg-cream: #f7f3ee;
+  --dg-card: #fffdf9;
+  --dg-active: #193e34;
+  position: relative;
+  overflow: hidden;
+  padding: clamp(2.8rem, 6vw, 4.8rem) clamp(1rem, 3.5vw, 2rem) clamp(3.6rem, 7vw, 5.8rem);
+  background: linear-gradient(180deg, #f6f3ee, #f1ece5 55%, #ebe5dc);
+  color: var(--dg-ink);
+}
+
+.dates-grid__header {
+  max-width: 40rem;
+  margin: 0 auto 2.4rem;
+  text-align: center;
+  transition:
+    opacity 0.7s ease,
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dates-grid__header.is-reveal-ready:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(0.9rem);
+}
+
+.dates-grid__header h2 {
+  margin: 0;
+  color: var(--dg-ink);
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 7vw, 3.4rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.dates-grid__sub {
+  margin: 0.7rem 0 0;
+  color: var(--dg-soft);
+  font-family: var(--font-body);
+  font-size: 0.98rem;
+  font-weight: 300;
+}
+
+.dates-grid__rule {
+  display: block;
+  width: 3.2rem;
+  height: 3px;
+  margin: 1rem auto 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #d7b588, #b48634);
+}
+
+.dates-grid__list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  width: min(100%, 72rem);
+  margin: 0 auto;
+}
+
+.dates-grid__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 15rem;
+  padding: 1.35rem 1.3rem 1.45rem;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(180, 160, 130, 0.28);
+  background: var(--dg-card);
+  box-shadow: 0 14px 34px -26px rgba(40, 32, 24, 0.35);
+  transition:
+    opacity 0.65s ease,
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease,
+    background-color 0.3s ease,
+    border-color 0.3s ease;
+  transition-delay: var(--card-delay, 0ms);
+}
+
+.dates-grid__card.is-reveal-ready:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(1.1rem) scale(0.98);
+}
+
+.dates-grid__card:hover {
+  box-shadow: 0 22px 44px -24px rgba(61, 43, 25, 0.4);
+  transform: translateY(-3px);
+}
+
+.dates-grid__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.dates-grid__icon {
+  display: grid;
+  place-items: center;
+  width: 2.7rem;
+  height: 2.7rem;
+  border-radius: 0.7rem;
+  background: rgba(215, 181, 136, 0.22);
+  color: var(--dg-ink);
+}
+
+.dates-grid__num {
+  color: rgba(11, 48, 44, 0.28);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.dates-grid__date {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-bottom: 0.75rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(215, 181, 136, 0.2);
+  color: var(--dg-ink);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.dates-grid__card h3 {
+  margin: 0;
+  color: var(--dg-ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.6vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.dates-grid__card p {
+  margin: 0.55rem 0 0;
+  color: var(--dg-soft);
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  font-weight: 300;
+  line-height: 1.55;
+}
+
+.dates-grid__card.is-active {
+  background: var(--dg-active);
+  border-color: rgba(215, 181, 136, 0.35);
+  box-shadow: 0 18px 40px -22px rgba(10, 40, 30, 0.55);
+}
+
+.dates-grid__card.is-active .dates-grid__icon {
+  background: rgba(215, 181, 136, 0.28);
+  color: #f7f3ee;
+}
+
+.dates-grid__card.is-active .dates-grid__num {
+  color: rgba(247, 243, 238, 0.35);
+}
+
+.dates-grid__card.is-active .dates-grid__date {
+  background: #f7f3ee;
+  color: var(--dg-active);
+}
+
+.dates-grid__card.is-active h3,
+.dates-grid__card.is-active p {
+  color: #f7f3ee;
+}
+
+.dates-grid__card.is-active p {
+  color: rgba(247, 243, 238, 0.78);
+}
+
+html[data-ui-lang="hi"] .dates-grid__header h2,
+html[data-ui-lang="hi"] .dates-grid__card h3 {
+  font-family: var(--font-display-hi);
+}
+
+html[data-ui-lang="hi"] .dates-grid__sub,
+html[data-ui-lang="hi"] .dates-grid__card p,
+html[data-ui-lang="hi"] .dates-grid__date {
+  font-family: var(--font-body-hi);
+}
+
+html[data-ui-lang="hi"] .dates-grid__card p {
+  font-size: 1rem;
+}
+
+@media (min-width: 720px) {
+  .dates-grid__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .dates-grid__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .dates-grid__card {
+    min-height: 16.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dates-grid__header,
+  .dates-grid__card {
+    transition: none;
+  }
+}

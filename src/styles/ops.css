@@ -1,0 +1,200 @@
+.ops-page {
+  min-height: 100vh;
+  padding: 2rem 1rem 4rem;
+  background: linear-gradient(180deg, #fbf6ea, #f6efe0);
+  color: #2a2320;
+  font-family: var(--font-body-latin);
+}
+
+.ops-header {
+  display: flex;
+  max-width: 56rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 auto 1.5rem;
+}
+
+.ops-page h1 {
+  font-family: var(--font-display-latin);
+  font-size: 2rem;
+}
+
+.ops-page h2 {
+  margin-bottom: 0.8rem;
+  font-family: var(--font-display-latin);
+  font-size: 1.35rem;
+}
+
+.ops-card {
+  max-width: 56rem;
+  margin: 0 auto 1.25rem;
+  padding: 1.5rem;
+  border: 1px solid rgba(190, 145, 62, 0.4);
+  border-radius: 1rem;
+  background: #fffdf8;
+  box-shadow: 0 10px 30px -24px rgba(94, 61, 24, 0.6);
+}
+
+.ops-card > p {
+  margin-bottom: 0.8rem;
+  color: #6b6560;
+  font-size: 0.9rem;
+}
+
+.ops-login {
+  max-width: 24rem;
+  margin-top: 12vh;
+}
+
+.ops-login p {
+  margin: 0.4rem 0 1rem;
+}
+
+.ops-login button {
+  margin-top: 1rem;
+}
+
+.ops-page label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: #6b5a44;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.ops-page input,
+.ops-page textarea,
+.ops-page select {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid rgba(190, 145, 62, 0.45);
+  border-radius: 0.55rem;
+  background: #fff;
+  color: #2a2320;
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.ops-page input:focus,
+.ops-page textarea:focus,
+.ops-page select:focus {
+  outline: 2px solid rgba(190, 145, 62, 0.4);
+  outline-offset: 1px;
+}
+
+.ops-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.9rem;
+}
+
+.ops-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.ops-header .ops-actions {
+  margin-top: 0;
+}
+
+.ops-page button,
+.ops-header a {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid #193e34;
+  border-radius: 999px;
+  background: #193e34;
+  color: #fff8e9;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.ops-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.ops-page .ops-secondary,
+.ops-header a {
+  border-color: rgba(190, 145, 62, 0.6);
+  background: transparent;
+  color: #6b4e1f;
+}
+
+.ops-page .ops-danger {
+  border-color: #a33a3a;
+  background: transparent;
+  color: #a33a3a;
+}
+
+.ops-update {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px dashed rgba(190, 145, 62, 0.35);
+}
+
+.ops-update h3 {
+  margin: 0.25rem 0;
+  font-family: var(--font-display-latin);
+  font-size: 1.15rem;
+}
+
+.ops-update small {
+  color: #9c7040;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ops-update p {
+  color: #5b6170;
+  font-size: 0.9rem;
+}
+
+.ops-update .ops-actions {
+  margin-top: 0;
+}
+
+.ops-update-form {
+  width: 100%;
+}
+
+.ops-json {
+  min-height: 28rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  font-size: 0.8rem !important;
+  line-height: 1.45;
+}
+
+.ops-error,
+.ops-success {
+  max-width: 56rem;
+  margin: 0 auto 1rem;
+  padding: 0.7rem 1rem;
+  border-radius: 0.6rem;
+  font-size: 0.9rem;
+}
+
+.ops-error {
+  background: #fbe4e4;
+  color: #8a2a2a;
+}
+
+.ops-success {
+  background: #e3f1e8;
+  color: #1f5a3a;
+}

@@ -1,0 +1,367 @@
+.hero-banner {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  place-items: stretch;
+  align-content: start;
+  overflow: hidden;
+  background: #12100e;
+  color: #f4efe7;
+}
+
+.hero-banner__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-banner__media video,
+.hero-banner__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.06);
+  transition:
+    opacity 1.2s ease,
+    transform 8s cubic-bezier(0.16, 0.84, 0.22, 1);
+}
+
+.hero-banner.is-visible .hero-banner__media video.is-ready,
+.hero-banner.is-visible .hero-banner__media img.is-ready {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.hero-banner__shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(12, 10, 8, 0.35) 0%, rgba(12, 10, 8, 0.2) 35%, rgba(12, 10, 8, 0.72) 72%, rgba(12, 10, 8, 0.92) 100%),
+    linear-gradient(90deg, rgba(12, 10, 8, 0.35), transparent 40%, rgba(12, 10, 8, 0.25));
+  pointer-events: none;
+}
+
+.hero-banner__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 1px solid rgba(244, 239, 231, 0.55);
+  border-radius: 50%;
+  background: rgba(18, 16, 14, 0.45);
+  color: #f4efe7;
+  transform: translate(-50%, -50%);
+}
+
+.hero-banner__mute {
+  position: absolute;
+  right: 1rem;
+  bottom: 1.1rem;
+  z-index: 4;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid rgba(244, 239, 231, 0.35);
+  border-radius: 999px;
+  background: rgba(18, 16, 14, 0.62);
+  color: #f4efe7;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(6px);
+}
+
+.hero-banner__mute.is-muted {
+  border-color: rgba(217, 180, 106, 0.75);
+  background: rgba(122, 31, 43, 0.88);
+  box-shadow: 0 8px 22px -12px rgba(0, 0, 0, 0.55);
+  animation: heroMutePulse 1.6s ease-in-out infinite;
+}
+
+@keyframes heroMutePulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+.hero-banner__content {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  width: min(56rem, 100%);
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: clamp(4.5rem, 9vh, 5.75rem) clamp(1.25rem, 4vw, 2.5rem) clamp(1.6rem, 4vh, 2.4rem);
+  text-align: center;
+  opacity: 0;
+  transform: translateY(1.4rem);
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.25s,
+    transform 1s cubic-bezier(0.22, 1, 0.36, 1) 0.25s;
+}
+
+.hero-banner.is-visible .hero-banner__content {
+  opacity: 1;
+  transform: none;
+}
+
+.hero-banner__blessings {
+  margin: 0 0 1.1rem;
+  color: rgba(244, 239, 231, 0.72);
+  font-family: var(--font-body);
+  font-size: clamp(1.24rem, 3.6vw, 1.44rem);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  line-height: 1.55;
+}
+
+.hero-banner__eyebrow {
+  margin: 0.35rem 0 0.7rem;
+  color: #d7b588;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+}
+
+.hero-banner__names {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.35rem 0.7rem;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 11vw, 6.4rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 0.92;
+  overflow: visible;
+}
+
+.hero-banner__names span {
+  display: inline-block;
+  padding-inline: 0.06em;
+  overflow: visible;
+}
+
+.hero-banner__names em {
+  color: #d7b588;
+  font-family: var(--font-display);
+  font-size: 0.55em;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.hero-banner__parentage {
+  display: grid;
+  gap: 0.25rem;
+  margin: 1rem auto 0;
+  max-width: 34rem;
+  color: rgba(244, 239, 231, 0.72);
+  font-family: var(--font-body);
+  font-size: clamp(0.68rem, 1.7vw, 0.78rem);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  line-height: 1.45;
+}
+
+.hero-banner__meta {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin: 1.15rem 0 0;
+  color: #f4efe7;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.hero-banner__meta strong {
+  font-weight: 500;
+}
+
+.hero-banner__countdown {
+  display: grid;
+  gap: 1rem;
+  width: min(34rem, 100%);
+  margin: 0 auto 1.35rem;
+  padding: 0.85rem 1.1rem 0.9rem;
+  border: 1px solid rgba(215, 181, 136, 0.35);
+  background: rgba(12, 10, 8, 0.42);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.hero-banner__countdown-days {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.hero-banner__countdown-days strong {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 8vw, 3.6rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.hero-banner__countdown-days span {
+  color: rgba(244, 239, 231, 0.7);
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.hero-banner__countdown-units {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.35rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(244, 239, 231, 0.16);
+}
+
+.hero-banner__countdown-unit {
+  min-width: 2.8rem;
+  text-align: center;
+}
+
+.hero-banner__countdown-unit strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 4vw, 1.7rem);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.hero-banner__countdown-unit span {
+  display: block;
+  margin-top: 0.35rem;
+  color: rgba(244, 239, 231, 0.62);
+  font-family: var(--font-body);
+  font-size: 0.55rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hero-banner__countdown-sep {
+  padding-top: 0.15rem;
+  color: rgba(215, 181, 136, 0.7);
+  font-size: 1rem;
+}
+
+.hero-banner__scroll {
+  margin-top: auto;
+  padding: 1.5rem 0.75rem 0.35rem;
+  border: 0;
+  background: transparent;
+  color: rgba(244, 239, 231, 0.55);
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.hero-banner__scroll:hover,
+.hero-banner__scroll:focus-visible {
+  color: rgba(244, 239, 231, 0.9);
+  outline: none;
+  transform: translateY(2px);
+}
+
+html[data-ui-lang="hi"] .hero-banner__eyebrow,
+html[data-ui-lang="hi"] .hero-banner__meta,
+html[data-ui-lang="hi"] .hero-banner__countdown-days span,
+html[data-ui-lang="hi"] .hero-banner__scroll {
+  letter-spacing: 0.06em;
+  text-transform: none;
+  font-family: var(--font-body-hi);
+}
+
+html[data-ui-lang="hi"] .hero-banner__blessings,
+html[data-ui-lang="hi"] .hero-banner__parentage,
+html[data-ui-lang="hi"] .hero-banner__countdown-unit span {
+  font-family: var(--font-body-hi);
+  letter-spacing: 0.02em;
+}
+
+html[data-ui-lang="hi"] .hero-banner__names {
+  font-family: var(--font-display-hi);
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+
+html[data-ui-lang="hi"] .hero-banner__names span {
+  padding-inline: 0.12em 0.18em;
+}
+
+html[data-ui-lang="hi"] .hero-banner__eyebrow {
+  font-size: 1rem;
+}
+
+html[data-ui-lang="hi"] .hero-banner__countdown-days span {
+  font-size: 0.9rem;
+}
+
+html[data-ui-lang="hi"] .hero-banner__scroll {
+  font-size: 0.9rem;
+}
+
+@media (min-width: 768px) {
+  .hero-banner__countdown {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 1.4rem;
+    text-align: left;
+    padding: 1rem 1.35rem;
+  }
+
+  .hero-banner__countdown-days {
+    align-items: flex-start;
+    padding-right: 1.2rem;
+    border-right: 1px solid rgba(244, 239, 231, 0.16);
+  }
+
+  .hero-banner__countdown-units {
+    justify-content: flex-end;
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-banner__media video,
+  .hero-banner__media img,
+  .hero-banner__content {
+    transition: none;
+    transform: none;
+  }
+}
